@@ -18,7 +18,7 @@ const Signup: React.FC<SignupProps> = ({ onSuccess}) => {
   const handleOnSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     try {
-      const response = await axios.post("http://localhost:2000/api/signup", {
+      const response = await axios.post("https://vercel-clothing-website-with-typesc-psi.vercel.app/api/signup", {
         name: credentials.name,
         email: credentials.email,
         password: credentials.password,

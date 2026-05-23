@@ -22,7 +22,7 @@ const Men = () => {
   const { search, setSearch } = use_Context();
   const handleMenData = async () => {
     try {
-      const Men = await axios.get("http://localhost:2000/api/data");
+      const Men = await axios.get("https://vercel-clothing-website-with-typesc-psi.vercel.app/api/data");
       const MenData = await Men.data.data.ItemsData;
 
       setMenData(MenData);

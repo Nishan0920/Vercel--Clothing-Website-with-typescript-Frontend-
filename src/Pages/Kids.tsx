@@ -21,7 +21,7 @@ const Kids = () => {
   const { search, setSearch } = use_Context();
   const handleKidData = async () => {
     try {
-      const Kids = await axios.get("http://localhost:2000/api/data");
+      const Kids = await axios.get("https://vercel-clothing-website-with-typesc-psi.vercel.app/api/data");
       const KidsData = await Kids.data.data.ItemsData;
 
       setkidData(KidsData);

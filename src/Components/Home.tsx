@@ -29,7 +29,7 @@ const Home: React.FC = () => {
 
   const handleOnSubmit = async () => {
     try {
-      const fetch_data = await axios.get("http://localhost:2000/api/data");
+      const fetch_data = await axios.get("https://vercel-clothing-website-with-typesc-psi.vercel.app/api/data");
 
       const AllData = await fetch_data.data.data.ItemsData;
 
